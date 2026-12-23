@@ -1,11 +1,10 @@
 ---
 title: logseqtoanki.com Is Moving to markdowntocards.com
 date: 2026-08-25 06:30:54
-resolved: false
+resolved: true
 informational: true
 section: issue
 affected:
-    - www.logseqtoanki.com
     - www.markdowntocards.com
 ---
 

@@ -5,7 +5,6 @@ resolved: true
 informational: true
 section: issue
 affected:
-    - benchmarks.jackrschumacher.com
     - devices.jackrschumacher.com
 ---
 
